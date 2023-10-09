@@ -16,6 +16,8 @@ In order to move forward from the simple model Mars configurations we will need 
 
 
 ## Getting Started:
+* [Quick Start Guide to running CAM-Mars]()
+* [CAM-Mars Developer Notes]()
 * [CAM Documentation](https://ncar.github.io/CAM/doc/build/html/index.html)
 
 ## Next steps:
