@@ -23,14 +23,14 @@ In order to move forward from the simple model Mars configurations we will need 
 ## Next steps:
 * Link SOCRATES library to CAM executable
 * Flesh out CAM-SOCRATES interface
-> 1. Add constituents (95% CO2, 5% N2) to the model (John) - 
+> 1. Add constituents (95% CO2, 5% N2) to the model 
 > 1. enable advected and non-advected designation and framework to add chemistry
-> 1. Define a radiative transfer interface (Brian and John)
+> 1. Define a radiative transfer interface
 > 1. Calls necessary init functions (loads correlated-k tables)
 > 1. Passes in radiatively active gases
 > 1. Accesses necessary calendar functions (e.g., solar zenith angle)
 > 1. Returns SW and LW heating/cooling rates and tendency on state variables
-> 1. Adds diagnostic variables to history output (Brian)
+> 1. Adds diagnostic variables to history output
 > 1. Applies net state tendency
 
 * Docker updates to include latest additions
