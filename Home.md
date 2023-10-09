@@ -1,6 +1,6 @@
 # Welcome to the CESM-planets wiki!
 
-CESM-Planets is a natural progression of the Community Earth System Modeling framework to enable the study of planetary environments. The initial development is focused on enhancing the functionality of the Community Atmosphere Model (CAM) to accurately model the atmospheric process of Mars.
+CESM-Planets is a natural progression of the Community Earth System Modeling framework to enable the study of planetary environments. The initial development is focused on enhancing the functionality of the Community Atmosphere Model (CAM) to accurately model the atmospheric processes of Mars.
 
 ## Completed and Future Tasking:
 
