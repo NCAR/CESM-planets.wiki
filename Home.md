@@ -32,5 +32,6 @@ In order to move away from simple model Mars configurations we will need to deve
 > 1. Applies net state tendency
 
 * Docker updates to include latest additions
-* Create and debug Mars Topography
+* Create and debug Mars Topography in HS test setup
+* Modify SOCRATES library interface files to allow use of CESM/CAM constants, type definitions, etc.
 
