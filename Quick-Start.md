@@ -11,7 +11,7 @@
     ./manage_externals/checkout_externals
 
 ## Create a Held-Suarez Mars case
-A simple session to configure, build and run a Mars case for 3 days is illustrated as follows
+A simple session to configure, build and run a Mars case for 1 day is illustrated as follows
 
     cd cime/scripts
     ./create_newcase --case test_Mars --compset FMARSHS94  --res ne16_ne16_mg17 --compiler intel --run-unsupported
