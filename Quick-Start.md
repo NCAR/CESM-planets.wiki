@@ -22,14 +22,9 @@ A simple session to configure, build and run a Mars case for 3 days is illustrat
     ./case.submit
 
 
-Using the –case, –compset, and –res parameters of create_newcase we have specified that our case will be named test_Mars, it will b\
-e set up to run a Simple Held_Suarez like forcing case, and CAM will use the Spectral Element dynamical core at a 2-degree resoluti\
-on. A new directory called test_Mars is created and contains the files and utilities to fine-tune the CAM configuration and run the\
- experiment. For this example, we will allow the model to use the default configuration settings and simply call case.setup, case.b\
-uild, and case.submit to finalize the case, build the executable, and run the model.
+Using the –case, –compset, and –res parameters of create_newcase we have specified that our case will be named test_Mars, it will be set up to run a Simple Held_Suarez like forcing case, and CAM will use the Spectral Element dynamical core at a 2-degree resolution. A new directory called test_Mars is created and contains the files and utilities to fine-tune the CAM configuration and run the experiment. For this example, we will allow the model to use the default configuration settings and simply call case.setup, case.build, and case.submit to finalize the case, build the executable, and run the model.
 
 A summary description of the setup/build/submit process can be found at the [CESM Quick Start](http://esmci.github.io/cime/versions/cesm2.2/html/users_guide/running-a-case.html)
-``
 
 Further, detailed information for each of the above steps can be found at:
 
