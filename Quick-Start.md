@@ -1,7 +1,7 @@
-#Quick Start to running CAM-Mars Held_Suarez-like simulation on NCAR supported machines.
+# Quick Start to running CAM-Mars Held_Suarez-like simulation on NCAR supported machines.
 
 
-##Download CESM-planets repository
+## Download CESM-planets repository
 git clone https://github.com/NCAR/CESM-planets.git
 cd CESM-planets
 
