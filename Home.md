@@ -17,7 +17,7 @@ In order to move forward from the simple model Mars configurations we will need 
 
 ## Getting Started:
 * [Quick Start Guide to running CAM-Mars](https://github.com/NCAR/CESM-planets/wiki/Quick-Start)
-* [CAM-Mars Developer Notes]()
+* [CAM-Mars Developer Notes](https://github.com/NCAR/CESM-planets/wiki/Release-Notes)
 * [CAM Documentation](https://ncar.github.io/CAM/doc/build/html/index.html)
 
 ## Next steps:
