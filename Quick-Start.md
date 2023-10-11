@@ -33,5 +33,4 @@ Further, detailed information for each of the above steps can be found at:
 * [case.build](http://esmci.github.io/cime/versions/cesm2.2/html/users_guide/building-a-case.html)
 * [case.submit](http://esmci.github.io/cime/versions/cesm2.2/html/users_guide/running-a-case.html)
 
-Users are encouraged to review these sections of the CIME user’s guide as they fully describe the CIME case control system used to \
-configure and run CAM.
+Users are encouraged to review these sections of the CIME user’s guide as they fully describe the CIME case control system used to configure and run CAM.
