@@ -2,7 +2,7 @@
 
 
 ## Download CESM-planets repository
-    git clone https://github.com/NCAR/CESM-planets.git
+    git clone --branch planets_dev https://github.com/NCAR/CESM-planets.git
 
 
 ## Checkout all externals including cam-mars atmosphere component of CESM-planets
