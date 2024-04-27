@@ -1,3 +1,24 @@
+# CESM-planets 2024-04-24
+
+## Developer Notes
+
+- CESM-Planets err'd out during the externals checkout phase due to GitHub's permanent removal of Subversion support on 2024-01-08. (Please see https://github.blog/2023-01-20-sunsetting-subversion-support/ for details.) We updated CESM-planets to the latest versions of CESM/CAM which fix the problem. 
+
+### New Features - NA
+
+### Bug Fixes/Parameter Tuning
+
+- CESM-planets now successfully checks out all external repositories.
+
+### Changed Config
+- Updated just about all External component versions 
+
+
+### Developers responsible for these fixes
+John Truesdale (@jtruesdal)
+
+***
+
 # CESM-planets 2023-10-11
 
 ## Developer Notes
